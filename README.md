@@ -277,7 +277,7 @@
 | Technology | Version | Role |
 |------------|---------|------|
 | Java | 25 | The language of the Jedi |
-| Spring Boot | 4.1.x | The Force that binds us |
+| Spring Boot | 4.2.x | The Force that binds us |
 | Maven | 4.x | The Senate's build system |
 | JUnit 5 | latest | The testing crystal |
 | Mockito | latest | The illusion master |
